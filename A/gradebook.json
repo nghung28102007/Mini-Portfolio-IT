@@ -1,0 +1,32 @@
+{
+    "courses": [
+        {
+            "code": "CSB101",
+            "name": "OMG",
+            "credits": 50,
+            "semester": "Fall 2023",
+            "score": 10.0
+        },
+        {
+            "code": "CSC101",
+            "name": "ngh",
+            "credits": 10,
+            "semester": "autum 2025",
+            "score": 90.0
+        },
+        {
+            "code": "AU5",
+            "name": "Bro",
+            "credits": 1,
+            "semester": "2026",
+            "score": 9.0
+        },
+        {
+            "code": "AUVH101",
+            "name": "English For GP 2",
+            "credits": 4,
+            "semester": "2026",
+            "score": 100.0
+        }
+    ]
+}
